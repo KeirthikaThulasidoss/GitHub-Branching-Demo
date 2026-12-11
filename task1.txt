@@ -1,0 +1,6 @@
+To complete the task :
+cretae a new branch 
+switch to the new branch (git switch -c branch name)
+check whether switched : (git branch)
+create a file 
+commit it to the github 
